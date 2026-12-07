@@ -2,15 +2,17 @@
 
 **AI/ML & Systems Engineer** · Muğla, Türkiye *(Remote / Open to Relocation)*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-285C70?style=flat-square&logo=cloudflare&logoColor=white)](https://portfolio.kr-efecan.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-krefecan-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/krefecan)
-[![GitHub](https://img.shields.io/badge/GitHub-karsterr-181717?style=flat-square&logo=github)](https://github.com/karsterr)
+[![Email](https://img.shields.io/badge/Email-kr.efecan%40gmail.com-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:kr.efecan@gmail.com)
+[![Upwork](https://img.shields.io/badge/Upwork-krefecan-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/krefecan)
 [![LeetCode](https://img.shields.io/badge/LeetCode-karaec-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/karaec/)
 
 I build practical machine learning pipelines, data workflows, and self-hosted Linux systems — focusing on reproducibility, observability, and clean engineering over hype.
 
 - **Focus:** Applied ML / Computer Vision / NLP, Python Backend & Data Pipelines, Linux Systems & Self-Hosted Infrastructure.
-- **Independent Engineering:** Co-founder & AI Engineering at **Babintech**.
-- **Community:** Volunteer at **Linux Users Association of Turkey (LKD)**; participant at **Deep Jam 2026**.
+- **Independent Engineering:** Co-founder & AI Engineering at [**Babintech**](https://github.com/Babintech) *(independent engineering group)*.
+- **Open Source & Community:** Merged contributor to [**ChrisTitusTech/linutil (PR #1376)**](https://github.com/ChrisTitusTech/linutil/pull/1376); volunteer at **Linux Users Association of Turkey (LKD)**; participant at **Deep Jam 2026**.
 
 ---
 
