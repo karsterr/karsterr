@@ -21,9 +21,9 @@ I build practical machine learning pipelines, data workflows, and self-hosted Li
 | Project | Stack | Highlights |
 |---|---|---|
 | [**job-scout**](https://github.com/karsterr/job-scout) | `Python` `Gemini API` `SQLite` `systemd` `RPi 5` | Self-hosted HITL job discovery & semantic scoring pipeline scanning **54+ ATS & remote feeds** (6,300+ listings/run) with structured JSON scoring, live Google Sheets sync, `ntfy` push alerts, and Uptime Kuma heartbeats. |
-| [**aquatrade-mlops**](https://github.com/karsterr/aquatrade-mlops) | `Python` `DuckDB` `Scikit-learn` `Pandas` | Monthly aquaculture trade ETL and recursive time-series forecasting with DuckDB, baseline comparisons, and local model tracking. |
+| [**aquatrade-mlops**](https://github.com/karsterr/aquatrade-mlops) | `Python` `DuckDB` `Scikit-learn` `pytest` `CI` | Monthly aquaculture trade ETL and leakage-free recursive time-series forecasting across 7 models, explicit `skipped_incomplete` data-readiness reporting, portable model registry, and **66 pytest tests**. |
 | [**nuvix**](https://github.com/karsterr/nuvix) | `C# 12` `.NET NativeAOT` `Linux` `SysFS` | Zero-dependency Linux TUI/CLI GPU session manager for NVIDIA Optimus laptops using direct kernel `sysfs` inspection and atomic configuration writes. |
-| [**turkish-university-sentiment-analysis**](https://github.com/karsterr/turkish-university-sentiment-analysis) | `Python` `Scikit-learn` `DuckDB` `Streamlit` | Turkish social-media sentiment & aspect analysis platform on **17,188 posts** achieving **89.56% accuracy / 0.8900 macro F1** with dual TF-IDF and interactive dashboards. |
+| [**turkish-university-sentiment-analysis**](https://github.com/karsterr/turkish-university-sentiment-analysis) | `Python` `Scikit-learn` `Dual TF-IDF` `DuckDB` `Streamlit` | Leakage-free Turkish sentiment & aspect platform achieving **90.20% accuracy / 0.8629 macro F1** on a 100% real-tweet test split (`1,653` held-out tweets), real `.joblib` inference CLI, and **20 pytest tests**. |
 | [**ai-geri-donusum-siniflandirma**](https://github.com/Babintech/ai-geri-donusum-siniflandirma) | `PyTorch` `MobileNetV2` `OpenCV` `Streamlit` | 6-class recyclable waste image classifier (~93% accuracy) using transfer learning and fine-tuning under **Babintech**. |
 
 ---
