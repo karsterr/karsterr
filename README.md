@@ -24,14 +24,14 @@ I build practical machine learning pipelines, data workflows, and self-hosted Li
 | [**aquatrade-mlops**](https://github.com/karsterr/aquatrade-mlops) | `Python` `DuckDB` `Scikit-learn` `pytest` `CI` | Monthly aquaculture trade ETL and leakage-free recursive time-series forecasting across 7 models, explicit `skipped_incomplete` data-readiness reporting, portable model registry, and **66 pytest tests**. |
 | [**nuvix**](https://github.com/karsterr/nuvix) | `C# 12` `.NET NativeAOT` `Linux` `SysFS` | Zero-dependency Linux TUI/CLI GPU session manager for NVIDIA Optimus laptops using direct kernel `sysfs` inspection and atomic configuration writes. |
 | [**turkish-university-sentiment-analysis**](https://github.com/karsterr/turkish-university-sentiment-analysis) | `Python` `Scikit-learn` `Dual TF-IDF` `DuckDB` `Streamlit` | Leakage-free Turkish sentiment & aspect platform achieving **90.20% accuracy / 0.8629 macro F1** on a 100% real-tweet test split (`1,653` held-out tweets), real `.joblib` inference CLI, and **20 pytest tests**. |
-| [**ai-geri-donusum-siniflandirma**](https://github.com/Babintech/ai-geri-donusum-siniflandirma) | `PyTorch` `MobileNetV2` `OpenCV` `Streamlit` | 6-class recyclable waste image classifier (~93% accuracy) using transfer learning and fine-tuning under **Babintech**. |
+| [**ai-geri-donusum-siniflandirma**](https://github.com/Babintech/ai-geri-donusum-siniflandirma) | `TensorFlow` `Keras` `MobileNetV2` `Streamlit` | 6-class recyclable waste image classifier (~93% accuracy) using transfer learning and fine-tuning under **Babintech**. |
 
 ---
 
 ## Core Toolkit
 
 - **Languages:** Python, SQL, C# (.NET NativeAOT), Bash
-- **ML & Data:** PyTorch, Scikit-learn, XGBoost, LightGBM, OpenCV, Pandas, DuckDB, SQLite, PostgreSQL
+- **ML & Data:** TensorFlow, PyTorch, Scikit-learn, XGBoost, LightGBM, OpenCV, Pandas, DuckDB, SQLite, PostgreSQL
 - **Systems & Infra:** GNU/Linux (Fedora, Ubuntu Server), Docker / Docker Compose, `systemd`, Tailscale, UFW, Uptime Kuma, `ntfy`, GitHub Actions
 
 ---
