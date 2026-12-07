@@ -2,7 +2,7 @@
 
 **AI/ML & Systems Engineer** · Muğla, Türkiye *(Remote / Open to Relocation)*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-285C70?style=flat-square&logo=cloudflare&logoColor=white)](https://portfolio.kr-efecan.workers.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-efecankara.dev-285C70?style=flat-square&logo=cloudflare&logoColor=white)](https://efecankara.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-krefecan-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/krefecan)
 [![Email](https://img.shields.io/badge/Email-kr.efecan%40gmail.com-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:kr.efecan@gmail.com)
 [![Upwork](https://img.shields.io/badge/Upwork-krefecan-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/krefecan)
