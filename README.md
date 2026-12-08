@@ -20,6 +20,7 @@ I build practical machine learning pipelines, data workflows, and self-hosted Li
 
 | Project | Stack | Highlights |
 |---|---|---|
+| [**qnx-aeb-guard**](https://github.com/karsterr/qnx-aeb-guard) | `C99` `QNX 8.0 RTOS` `Edge AI` `QEMU-KVM` | 4-process QNX 8.0 microkernel automotive AEB safety supervisor (`SCHED_FIFO` prio 40 100 Hz Resource Manager, Asymmetric Delay-Aware CBF, Synergistic Reverse-Switching Simplex, C99 MLP) — **0 collisions across 14/14 live fault-injection trials**, `p50 = 3.98 µs` jitter under CPU stress, `0.5–0.6 ms` `SIGKILL` respawn, **8.5× higher AI utilization** vs Latching Simplex. |
 | [**job-scout**](https://github.com/karsterr/job-scout) | `Python` `Gemini API` `SQLite` `systemd` `RPi 5` | Self-hosted HITL job discovery & semantic scoring pipeline scanning **54+ ATS & remote feeds** (6,300+ listings/run) with structured JSON scoring, live Google Sheets sync, `ntfy` push alerts, and Uptime Kuma heartbeats. |
 | [**aquatrade-mlops**](https://github.com/karsterr/aquatrade-mlops) | `Python` `DuckDB` `Scikit-learn` `pytest` `CI` | Monthly aquaculture trade ETL and leakage-free recursive time-series forecasting across 7 models, explicit `skipped_incomplete` data-readiness reporting, portable model registry, and **66 pytest tests**. |
 | [**nuvix**](https://github.com/karsterr/nuvix) | `C# 12` `.NET NativeAOT` `Linux` `SysFS` | Zero-dependency Linux TUI/CLI GPU session manager for NVIDIA Optimus laptops using direct kernel `sysfs` inspection and atomic configuration writes. |
@@ -30,9 +31,9 @@ I build practical machine learning pipelines, data workflows, and self-hosted Li
 
 ## Core Toolkit
 
-- **Languages:** Python, SQL, C# (.NET NativeAOT), Bash
+- **Languages:** Python, C99, SQL, C# (.NET NativeAOT), Bash
 - **ML & Data:** TensorFlow, PyTorch, Scikit-learn, XGBoost, LightGBM, OpenCV, Pandas, DuckDB, SQLite, PostgreSQL
-- **Systems & Infra:** GNU/Linux (Fedora, Ubuntu Server), Docker / Docker Compose, `systemd`, Tailscale, UFW, Uptime Kuma, `ntfy`, GitHub Actions
+- **Systems & Infra:** GNU/Linux (Fedora, Ubuntu Server), QNX 8.0 RTOS, Docker / Docker Compose, `systemd`, Tailscale, UFW, Uptime Kuma, `ntfy`, GitHub Actions
 
 ---
 
