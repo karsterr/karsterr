@@ -1,13 +1,21 @@
+<a href="https://efecankara.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karsterr/karsterr/main/assets/eck-banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/karsterr/karsterr/main/assets/eck-banner-light.png" />
+    <img src="https://raw.githubusercontent.com/karsterr/karsterr/main/assets/eck-banner-dark.png" alt="[eck] — Efe Can Kara · AI/ML & Linux Systems Engineering" width="100%" />
+  </picture>
+</a>
+
 # Efe Can Kara
 
 **AI/ML & Systems Engineer** · Muğla, Türkiye *(Remote / Open to Relocation)*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-efecankara.dev-285C70?style=flat-square&logo=cloudflare&logoColor=white)](https://efecankara.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-krefecan-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/krefecan)
-[![Email](https://img.shields.io/badge/Email-contact%40efecankara.dev-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@efecankara.dev)
-[![Upwork](https://img.shields.io/badge/Upwork-krefecan-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/krefecan)
-[![LeetCode](https://img.shields.io/badge/LeetCode-karaec-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/karaec/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40eckdev-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@eckdev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-efecankara.dev-285c70?style=flat-square&labelColor=111111&logo=cloudflare&logoColor=e2d9da)](https://efecankara.dev/)
+[![Email](https://img.shields.io/badge/Email-contact%40efecankara.dev-769da0?style=flat-square&labelColor=111111&logo=gmail&logoColor=e2d9da)](mailto:contact@efecankara.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-krefecan-353535?style=flat-square&labelColor=111111&logo=linkedin&logoColor=e2d9da)](https://www.linkedin.com/in/krefecan)
+[![Upwork](https://img.shields.io/badge/Upwork-krefecan-353535?style=flat-square&labelColor=111111&logo=upwork&logoColor=e2d9da)](https://www.upwork.com/freelancers/krefecan)
+[![LeetCode](https://img.shields.io/badge/LeetCode-karaec-353535?style=flat-square&labelColor=111111&logo=leetcode&logoColor=e2d9da)](https://leetcode.com/u/karaec/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40eckdev-353535?style=flat-square&labelColor=111111&logo=youtube&logoColor=e2d9da)](https://www.youtube.com/@eckdev)
 
 I build practical machine learning pipelines, data workflows, and self-hosted Linux systems — focusing on reproducibility, observability, and clean engineering over hype.
 
