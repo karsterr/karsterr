@@ -14,14 +14,13 @@
 [![Email](https://img.shields.io/badge/Email-contact%40efecankara.dev-769da0?style=flat-square&labelColor=111111&logo=gmail&logoColor=e2d9da)](mailto:contact@efecankara.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-krefecan-353535?style=flat-square&labelColor=111111&logo=linkedin&logoColor=e2d9da)](https://www.linkedin.com/in/krefecan)
 [![Upwork](https://img.shields.io/badge/Upwork-krefecan-353535?style=flat-square&labelColor=111111&logo=upwork&logoColor=e2d9da)](https://www.upwork.com/freelancers/krefecan)
-[![LeetCode](https://img.shields.io/badge/LeetCode-karaec-353535?style=flat-square&labelColor=111111&logo=leetcode&logoColor=e2d9da)](https://leetcode.com/u/karaec/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40eckdev-353535?style=flat-square&labelColor=111111&logo=youtube&logoColor=e2d9da)](https://www.youtube.com/@eckdev)
 
 I build practical machine learning pipelines, data workflows, and self-hosted Linux systems — focusing on reproducibility, observability, and clean engineering over hype.
 
 - **Focus:** Applied ML / Computer Vision / NLP, Python Backend & Data Pipelines, Linux Systems & Self-Hosted Infrastructure.
 - **Independent Engineering:** Co-founder & AI Engineering at [**Babintech**](https://github.com/Babintech) *(independent engineering group)*.
-- **Open Source & Community:** Merged contributor to [**ChrisTitusTech/linutil (PR #1376)**](https://github.com/ChrisTitusTech/linutil/pull/1376); volunteer at **Linux Users Association of Turkey (LKD)**; participant at **Deep Jam 2026**.
+- **Open Source & Community:** Merged contributor to [**ChrisTitusTech/linutil (PR #1376)**](https://github.com/ChrisTitusTech/linutil/pull/1376); volunteer at **Linux Users Association of Turkey (LKD)**.
 
 ---
 
@@ -48,6 +47,5 @@ I build practical machine learning pipelines, data workflows, and self-hosted Li
 
 ## Currently Building & Deepening
 
-- Strengthening core backend & CS fundamentals (**FastAPI**, REST APIs, databases, networking, daily algorithm practice).
+- Strengthening core backend & CS fundamentals (**FastAPI**, REST APIs, databases, networking, algorithm practice).
 - Operating a hardened **Raspberry Pi 5** homelab with least-privilege automation, self-hosted services, and automated health/thermal monitoring.
-- Prototyping an indie narrative game for **Deep Jam 2026**.
